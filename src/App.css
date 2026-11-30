@@ -1,0 +1,575 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #26352f;
+  background: #f6f9f6;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* NAVBAR */
+
+.navbar {
+  height: 75px;
+  padding: 0 9%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffffff;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: bold;
+  color: #173c30;
+}
+
+.logo span,
+.footer h2 span {
+  color: #52a77c;
+}
+
+.navbar nav {
+  display: flex;
+  gap: 35px;
+}
+
+.navbar nav a {
+  color: #4c5c53;
+  font-size: 14px;
+}
+
+.navbar nav a:hover {
+  color: #39986a;
+}
+
+.nav-button {
+  background: #205b42;
+  color: white;
+  padding: 12px 22px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+/* HERO SECTION */
+
+.hero {
+  min-height: 440px;
+  padding: 70px 10%;
+  background: linear-gradient(120deg, #e5f3e9, #f4f8ef);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.tagline,
+.section-tag {
+  color: #37966a;
+  letter-spacing: 2px;
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  line-height: 1.2;
+  color: #173c30;
+  margin-bottom: 20px;
+}
+
+.hero h1 span {
+  color: #48a477;
+}
+
+.hero-description {
+  color: #68776e;
+  line-height: 1.8;
+  max-width: 550px;
+  margin-bottom: 28px;
+  font-size: 15px;
+}
+
+.hero-button {
+  display: inline-block;
+  background: #205b42;
+  color: white;
+  padding: 15px 25px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.hero-button:hover,
+.calculate-btn:hover {
+  background: #17442f;
+}
+
+.hero-decoration {
+  width: 220px;
+  height: 220px;
+  min-width: 220px;
+  border-radius: 50%;
+  background: #d0ead9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.health-circle {
+  width: 160px;
+  height: 160px;
+  border: 3px solid #65b789;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #205b42;
+  gap: 8px;
+}
+
+.health-circle strong {
+  font-size: 32px;
+}
+
+.health-circle span {
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+/* CALCULATOR */
+
+.calculator-section {
+  padding: 75px 10%;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.section-heading h2 {
+  font-size: 34px;
+  color: #173c30;
+  margin-bottom: 12px;
+}
+
+.section-heading > p:last-child {
+  color: #7a8980;
+  font-size: 14px;
+}
+
+.calculator-card {
+  max-width: 950px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(34, 76, 51, 0.08);
+}
+
+.input-section {
+  padding: 40px;
+}
+
+.input-group {
+  margin-bottom: 25px;
+}
+
+.input-group label {
+  display: block;
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 10px;
+  color: #304c3e;
+}
+
+.input-wrapper {
+  display: flex;
+  align-items: center;
+  border: 1px solid #dce7df;
+  border-radius: 7px;
+  padding-right: 15px;
+  background: #fbfdfb;
+}
+
+.input-wrapper input {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+}
+
+.input-wrapper:focus-within {
+  border-color: #48a477;
+  box-shadow: 0 0 0 3px rgba(72, 164, 119, 0.12);
+}
+
+.input-wrapper span {
+  color: #48a477;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.button-group {
+  display: flex;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.calculate-btn {
+  flex: 1;
+  padding: 15px;
+  background: #205b42;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.reset-btn {
+  padding: 15px 20px;
+  background: #edf4ef;
+  color: #205b42;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.reset-btn:hover {
+  background: #dcebe1;
+}
+
+.error-message {
+  color: #d33c3c;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+/* RESULT */
+
+.result-section {
+  background: #edf6ef;
+  padding: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 330px;
+}
+
+.empty-result {
+  max-width: 290px;
+}
+
+.result-icon {
+  width: 65px;
+  height: 65px;
+  margin: auto auto 20px;
+  border-radius: 50%;
+  background: #d6ecdc;
+  color: #398b60;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+}
+
+.empty-result h3 {
+  color: #205b42;
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+.empty-result p {
+  color: #77887d;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.result-content {
+  width: 100%;
+}
+
+.result-label {
+  color: #438e64;
+  letter-spacing: 2px;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.bmi-number {
+  font-size: 65px;
+  color: #205b42;
+  margin: 12px 0;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 9px 22px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
+
+.underweight {
+  background: #e4efff;
+  color: #3268ae;
+}
+
+.normal {
+  background: #d5f2df;
+  color: #237345;
+}
+
+.overweight {
+  background: #fff0d2;
+  color: #a66b12;
+}
+
+.obese {
+  background: #ffe0df;
+  color: #bd3939;
+}
+
+.result-description {
+  color: #61746a;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.healthy-range {
+  padding: 15px;
+  background: white;
+  border-radius: 8px;
+}
+
+.healthy-range h4 {
+  color: #205b42;
+  margin-bottom: 8px;
+  font-size: 13px;
+}
+
+.healthy-range p {
+  color: #39986a;
+  font-size: 19px;
+  font-weight: bold;
+}
+
+.healthy-range span {
+  display: block;
+  color: #87928a;
+  font-size: 10px;
+  margin-top: 7px;
+}
+
+/* BMI CATEGORIES */
+
+.categories {
+  max-width: 950px;
+  margin: 55px auto 0;
+}
+
+.categories h3 {
+  text-align: center;
+  color: #173c30;
+  font-size: 22px;
+  margin-bottom: 25px;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.category-card {
+  text-align: center;
+  padding: 23px 10px;
+  border-radius: 9px;
+}
+
+.category-card span {
+  font-size: 12px;
+}
+
+.category-card h4 {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.category-card.under {
+  background: #e4efff;
+  color: #3268ae;
+}
+
+.category-card.normal {
+  background: #d5f2df;
+  color: #237345;
+}
+
+.category-card.over {
+  background: #fff0d2;
+  color: #a66b12;
+}
+
+.category-card.obese {
+  background: #ffe0df;
+  color: #bd3939;
+}
+
+/* ABOUT */
+
+.about-section {
+  text-align: center;
+  padding: 70px 20px;
+  background: #edf6ef;
+}
+
+.about-section h2 {
+  color: #173c30;
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.about-section > p:not(.section-tag) {
+  max-width: 650px;
+  margin: 0 auto 15px;
+  color: #68776e;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+.about-section .disclaimer {
+  font-size: 12px;
+}
+
+/* FOOTER */
+
+.footer {
+  background: #173c30;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.footer h2 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.footer p {
+  color: #c7d7cb;
+  font-size: 13px;
+  margin: 12px;
+}
+
+.footer hr {
+  width: 80%;
+  margin: 25px auto;
+  border: 0;
+  border-top: 1px solid #496455;
+}
+
+.footer h4 {
+  margin: 15px 0;
+}
+
+.footer .copyright {
+  font-size: 11px;
+  margin-top: 20px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 750px) {
+  .navbar {
+    padding: 0 5%;
+  }
+
+  .navbar nav {
+    gap: 12px;
+  }
+
+  .navbar nav a {
+    font-size: 11px;
+  }
+
+  .nav-button {
+    display: none;
+  }
+
+  .hero {
+    padding: 60px 7%;
+  }
+
+  .hero h1 {
+    font-size: 35px;
+  }
+
+  .hero-decoration {
+    display: none;
+  }
+
+  .calculator-section {
+    padding: 55px 5%;
+  }
+
+  .calculator-card {
+    grid-template-columns: 1fr;
+  }
+
+  .input-section,
+  .result-section {
+    padding: 30px 22px;
+  }
+
+  .category-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .section-heading h2 {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 400px) {
+  .navbar nav {
+    gap: 8px;
+  }
+
+  .navbar nav a {
+    font-size: 10px;
+  }
+
+  .logo {
+    font-size: 22px;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+}
